@@ -46,10 +46,6 @@ Andrea Romanino on 1 November 2027 for a single, non-renewable six-year term.
 Eight candidates have been shortlisted; three will advance to a second round of
 visits.
 
-The candidates are: Camillo Padoa-Schioppa, Paolo Cascini, Sandra Di Rocco,
-Sandro Scandolo, Antonio Riotto, Andrea Cavalli, Leticia Cugliandolo and
-Gianfranco Bertone.
-
 Students take part in the election through their representatives on the School
 Council, including those on the Academic Senate, Board of Directors and
 Evaluation Unit, and the six directly elected Council representatives. We
